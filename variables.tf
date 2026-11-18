@@ -23,3 +23,6 @@ variable "ssh_cidr" {
   description = "Your public IPv4 address in /32 CIDR notation."
   type        = string
 }
+# -------------------------Jenkins file variables-------------------
+variable "fileName" { type = string }
+variable "filePermission" { type = string }

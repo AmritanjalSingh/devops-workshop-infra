@@ -8,3 +8,8 @@ output "private_key" {
   value       = module.jenkins_ec2.private_key
   sensitive   = true
 }
+
+output "private_key_path" {
+  description = "Path to the local SSH private key file."
+  value       = module.jenkins_ssh_key.filename
+}
