@@ -7,6 +7,7 @@ terraform {
     region       = "ap-south-1"
     encrypt      = true
     use_lockfile = true
+    profile      = "dev-terraform"
   }
 
   required_providers {
@@ -18,5 +19,5 @@ terraform {
 
 provider "aws" {
   region  = var.aws_region
-  profile = "dev"
+  profile = "dev-terraform"
 }
