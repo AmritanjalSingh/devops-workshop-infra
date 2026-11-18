@@ -1,8 +1,12 @@
-# Copy to terraform.tfvars and fill in the account-specific values.
-aws_region     = "ap-south-1"
-ami_id         = "ami-REPLACE_ME"
-instance_type  = "t2.micro"
-subnet_id      = "subnet-REPLACE_ME"
-ssh_cidr       = "203.0.113.10/32"
-fileName       = "jenkins_key"
-filePermission = "0600"
+# Copy to terraform.tfvars to override the workshop defaults.
+aws_region                             = "ap-south-1"
+aws_profile                            = "dev-terraform"
+repository_name                        = "canteen-api"
+image_tag_mutability                   = "IMMUTABLE"
+image_tag_mutability_exclusion_filters = []
+scan_on_push                           = true
+encryption                             = { encryption_type = "AES256" }
+force_delete                           = false
+lifecycle_policy                       = null
+repository_policy                      = null
+tags                                   = {}
