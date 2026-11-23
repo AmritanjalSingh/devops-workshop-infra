@@ -1,0 +1,5 @@
+aws_region          = "ap-south-1"
+aws_profile         = "dev-terraform"
+cluster_name        = "workshop-team-01"
+subnet_ids          = ["subnet-REPLACE_FIRST", "subnet-REPLACE_SECOND"]
+public_access_cidrs = ["YOUR_PUBLIC_IPV4/32"]
