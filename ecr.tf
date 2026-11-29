@@ -9,5 +9,6 @@ module "canteen_api_ecr" {
   force_delete                           = var.force_delete
   lifecycle_policy                       = var.lifecycle_policy
   repository_policy                      = var.repository_policy
+  pull_role_name                         = module.jenkins_ec2.iam_role_name
   tags                                   = var.tags
 }

@@ -2,8 +2,8 @@ terraform {
   required_version = ">= 1.10.0"
 
   backend "s3" {
-    bucket       = "hitoktih-workshop-tfstate"
-    key          = "msis/canteen-api-ecr/terraform.tfstate"
+    bucket       = "workshop-tfstate-20261129133855-6888-24593"
+    key          = "msis/terraform.tfstate"
     region       = "ap-south-1"
     encrypt      = true
     use_lockfile = true

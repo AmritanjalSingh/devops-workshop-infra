@@ -1,3 +1,21 @@
+# -------------------------EC2 / Jenkins outputs-------------------
+output "public_ip" {
+  description = "Public IPv4 address of the Jenkins host."
+  value       = module.jenkins_ec2.public_ip
+}
+
+output "private_key" {
+  description = "SSH private key. Restrict access to Terraform state and exported keys."
+  value       = module.jenkins_ec2.private_key
+  sensitive   = true
+}
+
+output "private_key_path" {
+  description = "Path to the local SSH private key file."
+  value       = module.jenkins_ssh_key.filename
+}
+
+# -------------------------ECR outputs-------------------
 output "repository_name" {
   description = "Name of the ECR repository."
   value       = module.canteen_api_ecr.repository_name
