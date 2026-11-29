@@ -17,3 +17,8 @@ output "registry_id" {
   description = "AWS account ID of the private registry."
   value       = module.canteen_api_ecr.registry_id
 }
+
+output "iam_role_name" {
+  description = "Jenkins EC2 IAM role name for attaching additional policies."
+  value       = module.jenkins_ec2.iam_role_name
+}
