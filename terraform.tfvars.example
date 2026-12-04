@@ -1,8 +1,0 @@
-# Copy to terraform.tfvars and fill in the account-specific values.
-aws_region     = "ap-south-1"
-ami_id         = "ami-REPLACE_ME"
-instance_type  = "t2.micro"
-subnet_id      = "subnet-REPLACE_ME"
-ssh_cidr       = "203.0.113.10/32"
-fileName       = "jenkins_key"
-filePermission = "0600"
