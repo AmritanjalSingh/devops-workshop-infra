@@ -1,5 +1,5 @@
 aws_region    = "ap-south-1"
-ami_id        = "ami-00f9432980e1a6641"
+ami_id        = "ami-09d8c1e69d114dbf7"
 instance_type = "t3.large"
 subnet_id     = "subnet-07f76875082fb2445"
 ingress_rules = [
